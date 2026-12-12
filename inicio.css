@@ -62,7 +62,7 @@ nav ul a{text-decoration:none}
 .rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
 .rail figure{flex:none;margin:0;scroll-snap-align:start;position:relative}
 .rail img{height:360px;width:auto;object-fit:cover;border-radius:4px}
-.show.next{background:var(--lil);color:var(--ink);border:0;border-radius:6px;padding:26px 24px;margin-top:10px;align-items:center}
+.show.next{grid-template-columns:minmax(0,1fr) auto;background:var(--lil);color:var(--ink);border:0;border-radius:6px;padding:26px 24px;margin-top:10px;align-items:center}
 .show.next .d p{color:var(--ink)}
 .show.next .pill{background:var(--ink);color:var(--lil);justify-self:start}
 @media(max-width:760px){.show{grid-template-columns:minmax(0,1fr);gap:16px}.rail img{height:280px}}
@@ -89,5 +89,5 @@ footer p{margin:0;font-size:15px;line-height:1.6}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .show .d ul{list-style:none;padding:0;margin:14px 0 0;font-size:15px;line-height:1.7}
-.show.solo{grid-template-columns:200px minmax(0,1fr)}
+
 .cnt [hidden]{display:none}
