@@ -1,0 +1,17 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="base.css"><style>
+.hero{min-height:min(100svh,880px);display:flex;align-items:flex-end;text-align:center;background:var(--night)}
+.hero>img{object-position:50% 35%}
+.hero::after{background:linear-gradient(180deg,rgba(28,8,44,.45) 0,rgba(28,8,44,0) 16%,rgba(28,8,44,0) 50%,rgba(28,8,44,.7) 78%,var(--night) 100%)}
+.hero>.w{padding-bottom:56px;display:flex;flex-direction:column;align-items:center}
+.big{font-size:clamp(40px,7vw,104px)}
+.sub{margin-left:auto;margin-right:auto}
+.cta{justify-content:center}
+.cap{display:block;margin-top:22px}
+@media(max-width:760px){
+ .hero{min-height:0;display:block;padding-top:0}
+ .hero>img{position:relative;inset:auto;width:150%;max-width:none;height:auto;margin-left:-14%}
+ .hero::after{background:linear-gradient(180deg,rgba(28,8,44,.5) 0,rgba(28,8,44,0) 12%,rgba(28,8,44,0) 30%,var(--night) 56%)}
+ .hero>.w{margin-top:-120px;padding-bottom:44px}
+ .big{font-size:clamp(38px,10.6vw,80px)}
+}
+</style></head><body><header class="hero"><nav><div class="w"><a class="brand" href="#"><img src="../logo-claro.png" alt="">Laboratorio<br>Escénico</a><ul><li><a href="#">Lo que creemos</a></li><li><a href="#">En escena</a></li><li><a href="#">Clases</a></li><li><a href="#">Escribinos ↗</a></li></ul></div></nav><img src="../fotos/portada.jpg" alt="Estudiante en la tela durante Dos miradas, una escena"><div class="w"><p class="lab">Teatro y danza aérea · Managua</p><h1 class="big"><span>Laboratorio</span> <span>Escénico</span></h1><p class="sub">Un espacio de encuentro a través del cuerpo y la escena. Este proyecto es un experimento en evolución.</p><div class="cta"><a class="pill" href="#">Teatro ↗</a><a class="pill" href="#">Danza aérea ↗</a></div><span class="cap">Dos miradas, una escena · oct 2026</span></div></header></body></html>
