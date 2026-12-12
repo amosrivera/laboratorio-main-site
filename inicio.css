@@ -25,7 +25,7 @@ nav ul a{text-decoration:none}
 /* hero: el texto va sobre color liso y la foto entera al lado, sin recortar */
 .hero{background:linear-gradient(160deg,var(--plum) 0%,var(--night) 75%)}
 .hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px;align-items:center;padding-top:32px;padding-bottom:72px}
-.hero .big{font-size:clamp(38px,10.4vw,80px);letter-spacing:-.045em;line-height:.92}
+.hero .big{font-size:clamp(38px,5.2vw,80px);letter-spacing:-.045em;line-height:.92}
 .hero .big span{display:block}
 .hero .lab{color:var(--mute)}
 .hero .sub{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:28em;margin:22px 0 28px}
@@ -33,7 +33,7 @@ nav ul a{text-decoration:none}
 .hf{margin:0}
 .hf img{width:100%;height:auto;border-radius:8px}
 .hf figcaption{margin-top:10px;font-size:12px;color:var(--mute);text-align:right}
-@media(max-width:860px){.hg{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:4px;padding-bottom:56px}.hf{order:-1}}
+@media(max-width:860px){.hg{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:4px;padding-bottom:56px}.hf{order:-1}.hero .big{font-size:clamp(38px,10.4vw,80px)}}
 
 /* contadores */
 .cnt{background:var(--lil);color:var(--ink);padding:56px 0}
