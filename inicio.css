@@ -91,6 +91,5 @@ footer .big{font-size:clamp(40px,6vw,80px);max-width:12ch;margin-bottom:22px}
 footer p{margin:0;font-size:15px;line-height:1.6}
 
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.show .d ul{list-style:none;padding:0;margin:14px 0 0;font-size:15px;line-height:1.7}
 
 .cnt [hidden]{display:none}
