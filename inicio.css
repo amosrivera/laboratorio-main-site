@@ -65,7 +65,7 @@ nav ul a{text-decoration:none}
 .show.next{grid-template-columns:minmax(0,1fr) auto;background:var(--lil);color:var(--ink);border:0;border-radius:6px;padding:26px 24px;margin-top:10px;align-items:center}
 .show.next .d p{color:var(--ink)}
 .show.next .pill{background:var(--ink);color:var(--lil);justify-self:start}
-@media(max-width:760px){.show{grid-template-columns:minmax(0,1fr);gap:16px}.rail img{height:280px}}
+@media(max-width:760px){.show,.show.next{grid-template-columns:minmax(0,1fr);gap:16px}.rail img{height:280px}}
 /* clase */
 .cls{padding:60px 0 80px;border-top:1px solid rgba(235,223,255,.3)}
 .cls .g{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:28px}
