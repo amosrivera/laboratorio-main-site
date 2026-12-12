@@ -1,9 +1,9 @@
-// Contadores de horas. Mientras FUENTE esté vacía, se ven los números de noviembre escritos en index.html.
-// Cuando laboescenico.com esté en la lista de orígenes permitidos de la app, poné aquí:
-// https://laboratorio-escenico.arivera-utpmp.workers.dev/publico/contadores
+// Contadores de horas: los totales del último mes, leídos de la app de estudiantes (solo números, nunca nombres).
+// Los números escritos en index.html se ven mientras llega la respuesta.
 // Si la dirección no responde, o un número es menor que 20, ese contador se oculta.
+// Para que un dominio nuevo pueda leerla, se agrega a ORIGENES en src/contadores.js del repo laboratorio-escenico.
 {
-  const FUENTE = '';
+  const FUENTE = 'https://laboratorio-escenico.arivera-utpmp.workers.dev/publico/contadores';
   const MIN = 20;
   if (FUENTE) {
     const ocultar = clave => { const el = document.querySelector(`[data-c="${clave}"]`); if (el) el.hidden = true; };
