@@ -58,3 +58,6 @@
 .ruta .talleres{margin-top:30px}
 .ruta .igrow{border-color:rgba(48,14,64,.3)}.ruta .igrow p{color:var(--ink)}.ruta .pill.ig{color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
 @media(max-width:760px){.caminos{grid-template-columns:minmax(0,1fr);gap:36px}.camino .fotos{height:300px}}
+/* el número grande, solo la "h" pequeña */
+.cnt b span.n{font-size:1em;letter-spacing:-.07em}
+.cnt .t b{font-size:clamp(72px,9vw,130px)}
