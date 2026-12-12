@@ -61,3 +61,4 @@
 /* el número grande, solo la "h" pequeña */
 .cnt b span.n{font-size:1em;letter-spacing:-.07em}
 .cnt .t b{font-size:clamp(72px,9vw,130px)}
+.camino .fotos.uno video{object-position:50% 15%}
