@@ -68,11 +68,15 @@ nav ul a{text-decoration:none}
 
 /* puertas */
 .puertas{background:var(--lil);color:var(--ink);padding:70px 0 30px}
-.door{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px;border-top:2px solid var(--ink);padding:22px 0;text-decoration:none}
-.door b{font-size:clamp(48px,8vw,120px);font-weight:900;letter-spacing:-.07em;line-height:.85;text-transform:uppercase}
-.door span{font-size:16px;text-align:right}
+.door{display:flex;flex-direction:column;gap:12px;padding:26px 0;text-decoration:none}
+.door+.door{border-top:1px solid rgba(48,14,64,.22)}
+.door b{font-size:clamp(40px,11vw,64px);font-weight:900;letter-spacing:-.07em;line-height:.85;text-transform:uppercase}
+.door span{font-size:17px;font-weight:500;line-height:1.4;color:var(--ink)}
+.door span br{display:none}.door .sep{font-style:normal}
+.talleres{margin:18px 0 0;font-size:19px;font-weight:700}
+@media(min-width:760px){.door b{font-size:clamp(64px,8vw,120px)}}
+@media(min-width:900px){.door{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:32px}.door span{text-align:right;padding-bottom:4px}.door span br{display:inline}.door .sep{display:none}}
 .door:hover b{color:var(--plum)}
-.talleres{border-top:2px solid var(--ink);padding:20px 0 0;font-size:19px;font-weight:700}
 
 footer{background:var(--ink);color:var(--lil);padding:56px 0 64px}
 footer .g{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;align-items:end}
@@ -123,7 +127,7 @@ footer p{margin:0;font-size:15px;line-height:1.6}
 .cnt .t b{font-size:clamp(72px,9vw,130px)}
 
 /* preguntas frecuentes */
-.faq{border-top:2px solid var(--ink);margin-top:34px;padding-top:20px;max-width:46em}
+.faq{margin-top:56px;max-width:46em}
 .faq .lab{margin-bottom:6px}
 .faq details{border-bottom:1px solid rgba(48,14,64,.25)}
 .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font-weight:700;font-size:19px;letter-spacing:-.01em}
