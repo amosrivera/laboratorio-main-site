@@ -17,3 +17,8 @@ Sitio estático (HTML + CSS + un poco de JS, sin build). Igual que teatro y aér
 - La fila de la presentación navideña (19 dic 2026) se quita o pasa al archivo después de la fecha. Ese día también se quita el `Event` del bloque `ld+json` de `index.html` y la línea de la presentación en `llms.txt`.
 - Precios y horarios se copian de los sitios de teatro y aérea; si cambian allá, cambiarlos aquí también.
 - El texto de "Lo que creemos" es el manifiesto corto, sin cambios.
+
+## Velocidad (dic 2026)
+- Fotos en WebP (misma foto, menos peso). Los JPG/PNG originales quedan en el repo como respaldo.
+- `_headers`: el navegador guarda fotos, fuentes, CSS y JS una semana. Si cambiás una foto, subila con otro nombre. Si cambiás CSS o JS, subí el número `?v=` en `index.html`.
+- `_headers` también marca las direcciones workers.dev como `noindex`, para que Google no las muestre como copia del sitio.

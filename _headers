@@ -1,0 +1,34 @@
+# Reglas de Cloudflare para este sitio (no se publica como archivo).
+# Fotos, videos, fuentes, CSS y JS: el navegador los guarda una semana.
+# Si cambiás una foto o video, subilo con otro nombre; si cambiás CSS o JS, subí el número ?v= en index.html.
+/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+  X-Content-Type-Options: nosniff
+
+# La página en sí siempre se revisa, para que los cambios se vean al instante.
+/
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
+/index.html
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
+/robots.txt
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+
+/sitemap.xml
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+
+/llms.txt
+  ! Cache-Control
+  Cache-Control: public, max-age=3600
+
+# Las direcciones workers.dev no deben salir en Google (son copias del sitio).
+https://:worker.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:worker.:subdomain.workers.dev/*
+  X-Robots-Tag: noindex
