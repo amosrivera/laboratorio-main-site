@@ -1,4 +1,4 @@
-@font-face{font-family:DM;src:url(DMSans_400Regular.ttf)}@font-face{font-family:DM;src:url(DM500.ttf);font-weight:500}@font-face{font-family:DM;src:url(DMSans_700Bold.ttf);font-weight:700}@font-face{font-family:DM;src:url(DM900.ttf);font-weight:900}
+@font-face{font-family:DM;src:url(DMSans_400Regular.woff2) format("woff2"),url(DMSans_400Regular.ttf) format("truetype");font-weight:400;font-display:swap}@font-face{font-family:DM;src:url(DM500.woff2) format("woff2"),url(DM500.ttf) format("truetype");font-weight:500;font-display:swap}@font-face{font-family:DM;src:url(DMSans_700Bold.woff2) format("woff2"),url(DMSans_700Bold.ttf) format("truetype");font-weight:700;font-display:swap}@font-face{font-family:DM;src:url(DM900.woff2) format("woff2"),url(DM900.ttf) format("truetype");font-weight:900;font-display:swap}
 
 :root{--lil:#ebdfff;--ink:#300e40;--plum:#431267;--night:#1c082c;--mute:rgba(235,223,255,.68)}
 *{box-sizing:border-box;min-width:0}
@@ -121,3 +121,15 @@ footer p{margin:0;font-size:15px;line-height:1.6}
 /* el número grande, solo la "h" pequeña */
 .cnt b span.n{font-size:1em;letter-spacing:-.07em}
 .cnt .t b{font-size:clamp(72px,9vw,130px)}
+
+/* preguntas frecuentes */
+.faq{border-top:2px solid var(--ink);margin-top:34px;padding-top:20px;max-width:46em}
+.faq .lab{margin-bottom:6px}
+.faq details{border-bottom:1px solid rgba(48,14,64,.25)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font-weight:700;font-size:19px;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.faq p{margin:0 0 18px;max-width:40em}
+.puertas{padding-bottom:56px}
